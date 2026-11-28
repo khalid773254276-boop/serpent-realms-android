@@ -54,6 +54,12 @@ jobs:
           npx cap add android
           npx cap sync android
 
+
+      - name: Apply custom snake launcher icon
+        run: |
+          npm install --no-save sharp
+          node scripts/generate-android-icon.mjs
+
       - name: Build debug APK
         working-directory: android
         run: |

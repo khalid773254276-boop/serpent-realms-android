@@ -5,7 +5,6 @@ on:
   push:
     paths:
       - '3d-snake-adventure-game*.zip'
-      - '.github/workflows/build-3d-snake-apk.yml'
     branches: [main]
 
 permissions:
